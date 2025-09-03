@@ -1,0 +1,13 @@
+C:\Users\Mindegy\source\repos\App\App\bin\Debug\App.exe.config
+C:\Users\Mindegy\source\repos\App\App\bin\Debug\App.exe
+C:\Users\Mindegy\source\repos\App\App\bin\Debug\App.pdb
+C:\Users\Mindegy\source\repos\App\App\bin\Debug\GetID.dll
+C:\Users\Mindegy\source\repos\App\App\bin\Debug\GetID.xml
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.csproj.AssemblyReference.cache
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.Form1.resources
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.Properties.Resources.resources
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.csproj.GenerateResource.cache
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.csproj.CoreCompileInputs.cache
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.csproj.Up2Date
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.exe
+C:\Users\Mindegy\source\repos\App\App\obj\Debug\App.pdb
